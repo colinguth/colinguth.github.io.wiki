@@ -1,1 +1,1 @@
-![Hamilton](https://en.wikipedia.org/wiki/Hamilton_(musical)#/media/File:Hamilton-poster.jpg)
+https://upload.wikimedia.org/wikipedia/en/8/83/Hamilton-poster.jpg
